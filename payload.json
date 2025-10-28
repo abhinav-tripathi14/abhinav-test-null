@@ -1,0 +1,16 @@
+{
+  "data": {
+    "attributes": {
+      "message": "Test Message"
+    },
+    "type":"runs",
+    "relationships": {
+      "workspace": {
+        "data": {
+          "type": "workspaces",
+          "id": "ws-NgiNB1qbDAtus7ZM"
+        }
+      }
+    }
+  }
+}
